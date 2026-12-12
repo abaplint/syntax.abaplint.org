@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="820" height="101" viewBox="0 0 820 101">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 30v20m0 -10h20"></path>
+</g>
+<g>
+<path d="M40 40h0"></path>
+<path d="M780 40h0"></path>
+<path d="M40 40h20"></path>
+<g>
+<path d="M60 40h0"></path>
+<path d="M760 40h0"></path>
+<g class="comment ">
+<path d="M60 40h0"></path>
+<path d="M98 40h0"></path>
+<text x="79" y="45" class="comment">7.85</text>
+</g>
+<path d="M98 40h10"></path>
+<path d="M108 40h10"></path>
+<g>
+<path d="M118 40h0"></path>
+<path d="M760 40h0"></path>
+<g class="terminal ">
+<path d="M118 40h0"></path>
+<path d="M231.5 40h0"></path>
+<rect x="118" y="29" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="174.75" y="44">"APPENDING"</text>
+</g>
+<path d="M231.5 40h10"></path>
+<g>
+<path d="M241.5 40h0"></path>
+<path d="M352.5 40h0"></path>
+<path d="M241.5 40a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M261.5 20h71"></path>
+</g>
+<path d="M332.5 20a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M241.5 40h20"></path>
+<g class="terminal ">
+<path d="M261.5 40h0"></path>
+<path d="M332.5 40h0"></path>
+<rect x="261.5" y="29" width="71" height="22" rx="10" ry="10"></rect>
+<text x="297" y="44">"BASE"</text>
+</g>
+<path d="M332.5 40h20"></path>
+</g>
+<path d="M352.5 40h10"></path>
+<g>
+<path d="M362.5 40h0"></path>
+<path d="M760 40h0"></path>
+<g class="terminal ">
+<path d="M362.5 40h0"></path>
+<path d="M501.5 40h0"></path>
+<rect x="362.5" y="29" width="139" height="22" rx="10" ry="10"></rect>
+<text x="432" y="44">!"WParenLeftW"</text>
+</g>
+<path d="M501.5 40h10"></path>
+<path d="M511.5 40h10"></path>
+<g class="non-terminal ">
+<path d="M521.5 40h0"></path>
+<path d="M592.5 40h0"></path>
+<rect x="521.5" y="29" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="557" y="44">Source</text>
+</a>
+</g>
+<path d="M592.5 40h10"></path>
+<path d="M602.5 40h10"></path>
+<g class="terminal ">
+<path d="M612.5 40h0"></path>
+<path d="M760 40h0"></path>
+<rect x="612.5" y="29" width="147.5" height="22" rx="10" ry="10"></rect>
+<text x="686.25" y="44">!"WParenRightW"</text>
+</g>
+</g>
+</g>
+</g>
+<path d="M760 40h20"></path>
+<path d="M40 40a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 70h105.75"></path>
+<path d="M654.25 70h105.75"></path>
+<g class="terminal ">
+<path d="M165.75 70h0"></path>
+<path d="M236.75 70h0"></path>
+<rect x="165.75" y="59" width="71" height="22" rx="10" ry="10"></rect>
+<text x="201.25" y="74">"BASE"</text>
+</g>
+<path d="M236.75 70h10"></path>
+<path d="M246.75 70h10"></path>
+<g>
+<path d="M256.75 70h0"></path>
+<path d="M654.25 70h0"></path>
+<g class="terminal ">
+<path d="M256.75 70h0"></path>
+<path d="M395.75 70h0"></path>
+<rect x="256.75" y="59" width="139" height="22" rx="10" ry="10"></rect>
+<text x="326.25" y="74">!"WParenLeftW"</text>
+</g>
+<path d="M395.75 70h10"></path>
+<path d="M405.75 70h10"></path>
+<g class="non-terminal ">
+<path d="M415.75 70h0"></path>
+<path d="M486.75 70h0"></path>
+<rect x="415.75" y="59" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="451.25" y="74">Source</text>
+</a>
+</g>
+<path d="M486.75 70h10"></path>
+<path d="M496.75 70h10"></path>
+<g class="terminal ">
+<path d="M506.75 70h0"></path>
+<path d="M654.25 70h0"></path>
+<rect x="506.75" y="59" width="147.5" height="22" rx="10" ry="10"></rect>
+<text x="580.5" y="74">!"WParenRightW"</text>
+</g>
+</g>
+</g>
+<path d="M760 70a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 780 40 h 20 m 0 -10 v 20"></path>
+</g>
+</svg>
