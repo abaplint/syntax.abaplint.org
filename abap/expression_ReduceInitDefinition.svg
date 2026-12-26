@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="462.5" height="152" viewBox="0 0 462.5 152">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 21v20m0 -10h20"></path>
+</g>
+<g>
+<path d="M40 31h0"></path>
+<path d="M422.5 31h0"></path>
+<path d="M40 31h20"></path>
+<g>
+<path d="M60 31h21.25"></path>
+<path d="M381.25 31h21.25"></path>
+<g>
+<path d="M81.25 31h0"></path>
+<path d="M234.75 31h0"></path>
+<path d="M81.25 31h20"></path>
+<g class="non-terminal ">
+<path d="M101.25 31h25.5"></path>
+<path d="M189.25 31h25.5"></path>
+<rect x="126.75" y="20" width="62.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Field"><text x="158" y="35">Field</text>
+</a>
+</g>
+<path d="M214.75 31h20"></path>
+<path d="M81.25 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M101.25 61h0"></path>
+<path d="M214.75 61h0"></path>
+<rect x="101.25" y="50" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldSymbol"><text x="158" y="65">FieldSymbol</text>
+</a>
+</g>
+<path d="M214.75 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M234.75 31h10"></path>
+<g class="terminal ">
+<path d="M244.75 31h0"></path>
+<path d="M290.25 31h0"></path>
+<rect x="244.75" y="20" width="45.5" height="22" rx="10" ry="10"></rect>
+<text x="267.5" y="35">"="</text>
+</g>
+<path d="M290.25 31h10"></path>
+<path d="M300.25 31h10"></path>
+<g class="non-terminal ">
+<path d="M310.25 31h0"></path>
+<path d="M381.25 31h0"></path>
+<rect x="310.25" y="20" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="345.75" y="35">Source</text>
+</a>
+</g>
+</g>
+<path d="M402.5 31h20"></path>
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 91h0"></path>
+<path d="M402.5 91h0"></path>
+<g>
+<path d="M60 91h0"></path>
+<path d="M213.5 91h0"></path>
+<path d="M60 91h20"></path>
+<g class="non-terminal ">
+<path d="M80 91h25.5"></path>
+<path d="M168 91h25.5"></path>
+<rect x="105.5" y="80" width="62.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Field"><text x="136.75" y="95">Field</text>
+</a>
+</g>
+<path d="M193.5 91h20"></path>
+<path d="M60 91a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M80 121h0"></path>
+<path d="M193.5 121h0"></path>
+<rect x="80" y="110" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldSymbol"><text x="136.75" y="125">FieldSymbol</text>
+</a>
+</g>
+<path d="M193.5 121a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M213.5 91h10"></path>
+<g class="terminal ">
+<path d="M223.5 91h0"></path>
+<path d="M294.5 91h0"></path>
+<rect x="223.5" y="80" width="71" height="22" rx="10" ry="10"></rect>
+<text x="259" y="95">"TYPE"</text>
+</g>
+<path d="M294.5 91h10"></path>
+<path d="M304.5 91h10"></path>
+<g class="non-terminal ">
+<path d="M314.5 91h0"></path>
+<path d="M402.5 91h0"></path>
+<rect x="314.5" y="80" width="88" height="22"></rect>
+<a xlink:href="#/abap/expression/TypeName"><text x="358.5" y="95">TypeName</text>
+</a>
+</g>
+</g>
+<path d="M402.5 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 422.5 31 h 20 m 0 -10 v 20"></path>
+</g>
+</svg>
