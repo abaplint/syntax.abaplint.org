@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="1005.5" height="117" viewBox="0 0 1005.5 117">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 38v20m0 -10h20"></path>
+</g>
+<path d="M40 48h10"></path>
+<g>
+<path d="M50 48h0"></path>
+<path d="M955.5 48h0"></path>
+<g>
+<path d="M50 48h0"></path>
+<path d="M135.5 48h0"></path>
+<path d="M50 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M70 28h45.5"></path>
+</g>
+<path d="M115.5 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M50 48h20"></path>
+<g class="non-terminal ">
+<path d="M70 48h0"></path>
+<path d="M115.5 48h0"></path>
+<rect x="70" y="37" width="45.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Let"><text x="92.75" y="52">Let</text>
+</a>
+</g>
+<path d="M115.5 48h20"></path>
+</g>
+<path d="M135.5 48h10"></path>
+<g>
+<path d="M145.5 48h0"></path>
+<path d="M618 48h0"></path>
+<path d="M145.5 48h10"></path>
+<g>
+<path d="M155.5 48h0"></path>
+<path d="M608 48h0"></path>
+<g class="terminal ">
+<path d="M155.5 48h0"></path>
+<path d="M226.5 48h0"></path>
+<rect x="155.5" y="37" width="71" height="22" rx="10" ry="10"></rect>
+<text x="191" y="52">"WHEN"</text>
+</g>
+<path d="M226.5 48h10"></path>
+<path d="M236.5 48h10"></path>
+<g class="non-terminal ">
+<path d="M246.5 48h0"></path>
+<path d="M300.5 48h0"></path>
+<rect x="246.5" y="37" width="54" height="22"></rect>
+<a xlink:href="#/abap/expression/Cond"><text x="273.5" y="52">Cond</text>
+</a>
+</g>
+<path d="M300.5 48h10"></path>
+<path d="M310.5 48h10"></path>
+<g class="terminal ">
+<path d="M320.5 48h0"></path>
+<path d="M391.5 48h0"></path>
+<rect x="320.5" y="37" width="71" height="22" rx="10" ry="10"></rect>
+<text x="356" y="52">"THEN"</text>
+</g>
+<path d="M391.5 48h10"></path>
+<path d="M401.5 48h10"></path>
+<g>
+<path d="M411.5 48h0"></path>
+<path d="M608 48h0"></path>
+<g>
+<path d="M411.5 48h0"></path>
+<path d="M497 48h0"></path>
+<path d="M411.5 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M431.5 28h45.5"></path>
+</g>
+<path d="M477 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M411.5 48h20"></path>
+<g class="non-terminal ">
+<path d="M431.5 48h0"></path>
+<path d="M477 48h0"></path>
+<rect x="431.5" y="37" width="45.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Let"><text x="454.25" y="52">Let</text>
+</a>
+</g>
+<path d="M477 48h20"></path>
+</g>
+<g>
+<path d="M497 48h0"></path>
+<path d="M608 48h0"></path>
+<path d="M497 48h20"></path>
+<g class="non-terminal ">
+<path d="M517 48h4.25"></path>
+<path d="M583.75 48h4.25"></path>
+<rect x="521.25" y="37" width="62.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Throw"><text x="552.5" y="52">Throw</text>
+</a>
+</g>
+<path d="M588 48h20"></path>
+<path d="M497 48a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M517 78h0"></path>
+<path d="M588 78h0"></path>
+<rect x="517" y="67" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="552.5" y="82">Source</text>
+</a>
+</g>
+<path d="M588 78a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+</g>
+<path d="M608 48h10"></path>
+<path d="M155.5 48a10 10 0 0 0 -10 10v29a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M155.5 97h452.5"></path>
+</g>
+<path d="M608 97a10 10 0 0 0 10 -10v-29a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M618 48h10"></path>
+<g>
+<path d="M628 48h0"></path>
+<path d="M955.5 48h0"></path>
+<path d="M628 48a10 10 0 0 0 10 -10v-8a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M648 20h287.5"></path>
+</g>
+<path d="M935.5 20a10 10 0 0 1 10 10v8a10 10 0 0 0 10 10"></path>
+<path d="M628 48h20"></path>
+<g>
+<path d="M648 48h0"></path>
+<path d="M935.5 48h0"></path>
+<g class="terminal ">
+<path d="M648 48h0"></path>
+<path d="M719 48h0"></path>
+<rect x="648" y="37" width="71" height="22" rx="10" ry="10"></rect>
+<text x="683.5" y="52">"ELSE"</text>
+</g>
+<path d="M719 48h10"></path>
+<path d="M729 48h10"></path>
+<g>
+<path d="M739 48h0"></path>
+<path d="M935.5 48h0"></path>
+<g>
+<path d="M739 48h0"></path>
+<path d="M824.5 48h0"></path>
+<path d="M739 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M759 28h45.5"></path>
+</g>
+<path d="M804.5 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M739 48h20"></path>
+<g class="non-terminal ">
+<path d="M759 48h0"></path>
+<path d="M804.5 48h0"></path>
+<rect x="759" y="37" width="45.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Let"><text x="781.75" y="52">Let</text>
+</a>
+</g>
+<path d="M804.5 48h20"></path>
+</g>
+<g>
+<path d="M824.5 48h0"></path>
+<path d="M935.5 48h0"></path>
+<path d="M824.5 48h20"></path>
+<g class="non-terminal ">
+<path d="M844.5 48h4.25"></path>
+<path d="M911.25 48h4.25"></path>
+<rect x="848.75" y="37" width="62.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Throw"><text x="880" y="52">Throw</text>
+</a>
+</g>
+<path d="M915.5 48h20"></path>
+<path d="M824.5 48a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M844.5 78h0"></path>
+<path d="M915.5 78h0"></path>
+<rect x="844.5" y="67" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="880" y="82">Source</text>
+</a>
+</g>
+<path d="M915.5 78a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+</g>
+<path d="M935.5 48h20"></path>
+</g>
+</g>
+<path d="M955.5 48h10"></path>
+<path d="M 965.5 48 h 20 m 0 -10 v 20"></path>
+</g>
+</svg>

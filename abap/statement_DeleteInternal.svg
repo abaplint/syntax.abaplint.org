@@ -1,0 +1,1129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="1990.5" height="819" viewBox="0 0 1990.5 819">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 21v20m10 -20v20m-10 -10h20"></path>
+</g>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M1940.5 31h0"></path>
+<g class="terminal ">
+<path d="M50 31h0"></path>
+<path d="M138 31h0"></path>
+<rect x="50" y="20" width="88" height="22" rx="10" ry="10"></rect>
+<text x="94" y="35">"DELETE"</text>
+</g>
+<path d="M138 31h10"></path>
+<g>
+<path d="M148 31h0"></path>
+<path d="M1940.5 31h0"></path>
+<path d="M148 31h20"></path>
+<g>
+<path d="M168 31h431.5"></path>
+<path d="M1489 31h431.5"></path>
+<g class="terminal ">
+<path d="M599.5 31h0"></path>
+<path d="M679 31h0"></path>
+<rect x="599.5" y="20" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="639.25" y="35">"TABLE"</text>
+</g>
+<path d="M679 31h10"></path>
+<path d="M689 31h10"></path>
+<g class="non-terminal ">
+<path d="M699 31h0"></path>
+<path d="M770 31h0"></path>
+<rect x="699" y="20" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Target"><text x="734.5" y="35">Target</text>
+</a>
+</g>
+<path d="M770 31h10"></path>
+<g>
+<path d="M780 31h0"></path>
+<path d="M1489 31h0"></path>
+<path d="M780 31h20"></path>
+<g>
+<path d="M800 31h165.25"></path>
+<path d="M1303.75 31h165.25"></path>
+<path d="M995.25 31h10"></path>
+<g>
+<path d="M1005.25 31h49"></path>
+<path d="M1224.75 31h49"></path>
+<g class="terminal ">
+<path d="M1054.25 31h0"></path>
+<path d="M1133.75 31h0"></path>
+<rect x="1054.25" y="20" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="1094" y="35">"INDEX"</text>
+</g>
+<path d="M1133.75 31h10"></path>
+<path d="M1143.75 31h10"></path>
+<g class="non-terminal ">
+<path d="M1153.75 31h0"></path>
+<path d="M1224.75 31h0"></path>
+<rect x="1153.75" y="20" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="1189.25" y="35">Source</text>
+</a>
+</g>
+</g>
+<path d="M1273.75 31h10"></path>
+<path d="M995.25 31v20a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1005.25 61h0"></path>
+<path d="M1273.75 61h0"></path>
+<g class="terminal ">
+<path d="M1005.25 61h0"></path>
+<path d="M1118.75 61h0"></path>
+<rect x="1005.25" y="50" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="1062" y="65">"USING KEY"</text>
+</g>
+<path d="M1118.75 61h10"></path>
+<g>
+<path d="M1128.75 61h0"></path>
+<path d="M1273.75 61h0"></path>
+<path d="M1128.75 61h20"></path>
+<g class="non-terminal ">
+<path d="M1148.75 61h0"></path>
+<path d="M1253.75 61h0"></path>
+<rect x="1148.75" y="50" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="1201.25" y="65">SimpleName</text>
+</a>
+</g>
+<path d="M1253.75 61h20"></path>
+<path d="M1128.75 61a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1148.75 91h12.75"></path>
+<path d="M1241 91h12.75"></path>
+<rect x="1161.5" y="80" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1201.25" y="95">Dynamic</text>
+</a>
+</g>
+<path d="M1253.75 91a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1273.75 61a10 10 0 0 0 10 -10v-20"></path>
+<g class="diagram-text">
+<title>take one or more branches, once each, in any order</title>
+<path d="M 995.25 21 h -26 a 4 4 0 0 0 -4 4 v 12 a 4 4 0 0 0 4 4 h 26 z" class="diagram-text"></path>
+<text x="980.25" y="35" class="diagram-text">1+</text>
+<path d="M 1283.75 21 h 16 a 4 4 0 0 1 4 4 v 12 a 4 4 0 0 1 -4 4 h -16 z" class="diagram-text"></path>
+<path d="M 1290.75 29 a 4 4 0 1 0 6 -1 m 2.75 -1 h -4 v 4 m 0 -3 h 2" style="stroke-width: 1.75"></path>
+</g>
+</g>
+<path d="M1469 31h20"></path>
+<path d="M780 31a10 10 0 0 1 10 10v79a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M800 130h79.25"></path>
+<path d="M1389.75 130h79.25"></path>
+<g>
+<path d="M879.25 130h0"></path>
+<path d="M1081.25 130h0"></path>
+<path d="M879.25 130a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M899.25 110h162"></path>
+</g>
+<path d="M1061.25 110a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M879.25 130h20"></path>
+<g>
+<path d="M899.25 130h0"></path>
+<path d="M1061.25 130h0"></path>
+<g class="terminal ">
+<path d="M899.25 130h0"></path>
+<path d="M970.25 130h0"></path>
+<rect x="899.25" y="119" width="71" height="22" rx="10" ry="10"></rect>
+<text x="934.75" y="134">"FROM"</text>
+</g>
+<path d="M970.25 130h10"></path>
+<path d="M980.25 130h10"></path>
+<g class="non-terminal ">
+<path d="M990.25 130h0"></path>
+<path d="M1061.25 130h0"></path>
+<rect x="990.25" y="119" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="1025.75" y="134">Source</text>
+</a>
+</g>
+</g>
+<path d="M1061.25 130h20"></path>
+</g>
+<g>
+<path d="M1081.25 130h0"></path>
+<path d="M1389.75 130h0"></path>
+<path d="M1081.25 130a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1101.25 110h268.5"></path>
+</g>
+<path d="M1369.75 110a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1081.25 130h20"></path>
+<g>
+<path d="M1101.25 130h0"></path>
+<path d="M1369.75 130h0"></path>
+<g class="terminal ">
+<path d="M1101.25 130h0"></path>
+<path d="M1214.75 130h0"></path>
+<rect x="1101.25" y="119" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="1158" y="134">"USING KEY"</text>
+</g>
+<path d="M1214.75 130h10"></path>
+<g>
+<path d="M1224.75 130h0"></path>
+<path d="M1369.75 130h0"></path>
+<path d="M1224.75 130h20"></path>
+<g class="non-terminal ">
+<path d="M1244.75 130h0"></path>
+<path d="M1349.75 130h0"></path>
+<rect x="1244.75" y="119" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="1297.25" y="134">SimpleName</text>
+</a>
+</g>
+<path d="M1349.75 130h20"></path>
+<path d="M1224.75 130a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1244.75 160h12.75"></path>
+<path d="M1337 160h12.75"></path>
+<rect x="1257.5" y="149" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1297.25" y="164">Dynamic</text>
+</a>
+</g>
+<path d="M1349.75 160a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1369.75 130h20"></path>
+</g>
+</g>
+<path d="M1469 130a10 10 0 0 0 10 -10v-79a10 10 0 0 1 10 -10"></path>
+<path d="M780 31a10 10 0 0 1 10 10v148a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M800 199h0"></path>
+<path d="M1469 199h0"></path>
+<g class="terminal ">
+<path d="M800 199h0"></path>
+<path d="M956 199h0"></path>
+<rect x="800" y="188" width="156" height="22" rx="10" ry="10"></rect>
+<text x="878" y="203">"WITH TABLE KEY"</text>
+</g>
+<path d="M956 199h10"></path>
+<g>
+<path d="M966 199h0"></path>
+<path d="M1283 199h0"></path>
+<path d="M966 199a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M986 179h277"></path>
+</g>
+<path d="M1263 179a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M966 199h20"></path>
+<g>
+<path d="M986 199h0"></path>
+<path d="M1263 199h0"></path>
+<g>
+<path d="M986 199h0"></path>
+<path d="M1131 199h0"></path>
+<path d="M986 199h20"></path>
+<g class="non-terminal ">
+<path d="M1006 199h0"></path>
+<path d="M1111 199h0"></path>
+<rect x="1006" y="188" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="1058.5" y="203">SimpleName</text>
+</a>
+</g>
+<path d="M1111 199h20"></path>
+<path d="M986 199a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1006 229h12.75"></path>
+<path d="M1098.25 229h12.75"></path>
+<rect x="1018.75" y="218" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1058.5" y="233">Dynamic</text>
+</a>
+</g>
+<path d="M1111 229a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M1131 199h10"></path>
+<g class="terminal ">
+<path d="M1141 199h0"></path>
+<path d="M1263 199h0"></path>
+<rect x="1141" y="188" width="122" height="22" rx="10" ry="10"></rect>
+<text x="1202" y="203">"COMPONENTS"</text>
+</g>
+</g>
+<path d="M1263 199h20"></path>
+</g>
+<path d="M1283 199h10"></path>
+<g>
+<path d="M1293 199h0"></path>
+<path d="M1469 199h0"></path>
+<path d="M1293 199h10"></path>
+<g class="non-terminal ">
+<path d="M1303 199h0"></path>
+<path d="M1459 199h0"></path>
+<rect x="1303" y="188" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/ComponentCompare"><text x="1381" y="203">ComponentCompare</text>
+</a>
+</g>
+<path d="M1459 199h10"></path>
+<path d="M1303 199a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1303 219h156"></path>
+</g>
+<path d="M1459 219a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+</g>
+<path d="M1469 199a10 10 0 0 0 10 -10v-148a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1920.5 31h20"></path>
+<path d="M148 31a10 10 0 0 1 10 10v217a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M168 268h0"></path>
+<path d="M1920.5 268h0"></path>
+<g class="terminal ">
+<path d="M168 268h0"></path>
+<path d="M273 268h0"></path>
+<rect x="168" y="257" width="105" height="22" rx="10" ry="10"></rect>
+<text x="220.5" y="272">"ADJACENT"</text>
+</g>
+<path d="M273 268h10"></path>
+<path d="M283 268h10"></path>
+<g>
+<path d="M293 268h0"></path>
+<path d="M1920.5 268h0"></path>
+<g class="terminal ">
+<path d="M293 268h0"></path>
+<path d="M457.5 268h0"></path>
+<rect x="293" y="257" width="164.5" height="22" rx="10" ry="10"></rect>
+<text x="375.25" y="272">"DUPLICATES FROM"</text>
+</g>
+<path d="M457.5 268h10"></path>
+<path d="M467.5 268h10"></path>
+<g class="non-terminal ">
+<path d="M477.5 268h0"></path>
+<path d="M548.5 268h0"></path>
+<rect x="477.5" y="257" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Target"><text x="513" y="272">Target</text>
+</a>
+</g>
+<path d="M548.5 268h10"></path>
+<g>
+<path d="M558.5 268h0"></path>
+<path d="M867 268h0"></path>
+<path d="M558.5 268a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M578.5 248h268.5"></path>
+</g>
+<path d="M847 248a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M558.5 268h20"></path>
+<g>
+<path d="M578.5 268h0"></path>
+<path d="M847 268h0"></path>
+<g class="terminal ">
+<path d="M578.5 268h0"></path>
+<path d="M692 268h0"></path>
+<rect x="578.5" y="257" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="635.25" y="272">"USING KEY"</text>
+</g>
+<path d="M692 268h10"></path>
+<g>
+<path d="M702 268h0"></path>
+<path d="M847 268h0"></path>
+<path d="M702 268h20"></path>
+<g class="non-terminal ">
+<path d="M722 268h0"></path>
+<path d="M827 268h0"></path>
+<rect x="722" y="257" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="774.5" y="272">SimpleName</text>
+</a>
+</g>
+<path d="M827 268h20"></path>
+<path d="M702 268a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M722 298h12.75"></path>
+<path d="M814.25 298h12.75"></path>
+<rect x="734.75" y="287" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="774.5" y="302">Dynamic</text>
+</a>
+</g>
+<path d="M827 298a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M847 268h20"></path>
+</g>
+<g>
+<path d="M867 268h0"></path>
+<path d="M1612 268h0"></path>
+<path d="M867 268a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M887 248h705"></path>
+</g>
+<path d="M1592 248a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M867 268h20"></path>
+<g>
+<path d="M887 268h0"></path>
+<path d="M1592 268h0"></path>
+<g class="terminal ">
+<path d="M887 268h0"></path>
+<path d="M1000.5 268h0"></path>
+<rect x="887" y="257" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="943.75" y="272">"COMPARING"</text>
+</g>
+<path d="M1000.5 268h10"></path>
+<g>
+<path d="M1010.5 268h0"></path>
+<path d="M1592 268h0"></path>
+<path d="M1010.5 268h20"></path>
+<g class="terminal ">
+<path d="M1030.5 268h209.75"></path>
+<path d="M1362.25 268h209.75"></path>
+<rect x="1240.25" y="257" width="122" height="22" rx="10" ry="10"></rect>
+<text x="1301.25" y="272">"ALL FIELDS"</text>
+</g>
+<path d="M1572 268h20"></path>
+<path d="M1010.5 268a10 10 0 0 1 10 10v19a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1030.5 307h0"></path>
+<path d="M1572 307h0"></path>
+<path d="M1030.5 307h10"></path>
+<g>
+<path d="M1040.5 307h0"></path>
+<path d="M1562 307h0"></path>
+<path d="M1040.5 307h20"></path>
+<g>
+<path d="M1060.5 307h0"></path>
+<path d="M1542 307h0"></path>
+<g class="non-terminal ">
+<path d="M1060.5 307h0"></path>
+<path d="M1225 307h0"></path>
+<rect x="1060.5" y="296" width="164.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleFieldChain2"><text x="1142.75" y="311">SimpleFieldChain2</text>
+</a>
+</g>
+<path d="M1225 307h10"></path>
+<g>
+<path d="M1235 307h0"></path>
+<path d="M1388.5 307h0"></path>
+<path d="M1235 307a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1255 287h113.5"></path>
+</g>
+<path d="M1368.5 287a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1235 307h20"></path>
+<g class="non-terminal ">
+<path d="M1255 307h0"></path>
+<path d="M1368.5 307h0"></path>
+<rect x="1255" y="296" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldOffset"><text x="1311.75" y="311">FieldOffset</text>
+</a>
+</g>
+<path d="M1368.5 307h20"></path>
+</g>
+<g>
+<path d="M1388.5 307h0"></path>
+<path d="M1542 307h0"></path>
+<path d="M1388.5 307a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1408.5 287h113.5"></path>
+</g>
+<path d="M1522 287a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1388.5 307h20"></path>
+<g class="non-terminal ">
+<path d="M1408.5 307h0"></path>
+<path d="M1522 307h0"></path>
+<rect x="1408.5" y="296" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldLength"><text x="1465.25" y="311">FieldLength</text>
+</a>
+</g>
+<path d="M1522 307h20"></path>
+</g>
+</g>
+<path d="M1542 307h20"></path>
+<path d="M1040.5 307a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1060.5 337h201"></path>
+<path d="M1341 337h201"></path>
+<rect x="1261.5" y="326" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1301.25" y="341">Dynamic</text>
+</a>
+</g>
+<path d="M1542 337a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M1562 307h10"></path>
+<path d="M1040.5 307a10 10 0 0 0 -10 10v29a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1040.5 356h521.5"></path>
+</g>
+<path d="M1562 356a10 10 0 0 0 10 -10v-29a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M1572 307a10 10 0 0 0 10 -10v-19a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1592 268h20"></path>
+</g>
+<g>
+<path d="M1612 268h0"></path>
+<path d="M1920.5 268h0"></path>
+<path d="M1612 268a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1632 248h268.5"></path>
+</g>
+<path d="M1900.5 248a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1612 268h20"></path>
+<g>
+<path d="M1632 268h0"></path>
+<path d="M1900.5 268h0"></path>
+<g class="terminal ">
+<path d="M1632 268h0"></path>
+<path d="M1745.5 268h0"></path>
+<rect x="1632" y="257" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="1688.75" y="272">"USING KEY"</text>
+</g>
+<path d="M1745.5 268h10"></path>
+<g>
+<path d="M1755.5 268h0"></path>
+<path d="M1900.5 268h0"></path>
+<path d="M1755.5 268h20"></path>
+<g class="non-terminal ">
+<path d="M1775.5 268h0"></path>
+<path d="M1880.5 268h0"></path>
+<rect x="1775.5" y="257" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="1828" y="272">SimpleName</text>
+</a>
+</g>
+<path d="M1880.5 268h20"></path>
+<path d="M1755.5 268a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1775.5 298h12.75"></path>
+<path d="M1867.75 298h12.75"></path>
+<rect x="1788.25" y="287" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1828" y="302">Dynamic</text>
+</a>
+</g>
+<path d="M1880.5 298a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1900.5 268h20"></path>
+</g>
+</g>
+</g>
+<path d="M1920.5 268a10 10 0 0 0 10 -10v-217a10 10 0 0 1 10 -10"></path>
+<path d="M148 31a10 10 0 0 1 10 10v333a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M168 384h26.5"></path>
+<path d="M1894 384h26.5"></path>
+<g class="comment ">
+<path d="M194.5 384h0"></path>
+<path d="M246.5 384h0"></path>
+<text x="220.5" y="389" class="comment">Newest</text>
+</g>
+<path d="M246.5 384h10"></path>
+<path d="M256.5 384h10"></path>
+<g>
+<path d="M266.5 384h0"></path>
+<path d="M1894 384h0"></path>
+<g class="terminal ">
+<path d="M266.5 384h0"></path>
+<path d="M431 384h0"></path>
+<rect x="266.5" y="373" width="164.5" height="22" rx="10" ry="10"></rect>
+<text x="348.75" y="388">"DUPLICATES FROM"</text>
+</g>
+<path d="M431 384h10"></path>
+<path d="M441 384h10"></path>
+<g class="non-terminal ">
+<path d="M451 384h0"></path>
+<path d="M522 384h0"></path>
+<rect x="451" y="373" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Target"><text x="486.5" y="388">Target</text>
+</a>
+</g>
+<path d="M522 384h10"></path>
+<g>
+<path d="M532 384h0"></path>
+<path d="M840.5 384h0"></path>
+<path d="M532 384a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M552 364h268.5"></path>
+</g>
+<path d="M820.5 364a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M532 384h20"></path>
+<g>
+<path d="M552 384h0"></path>
+<path d="M820.5 384h0"></path>
+<g class="terminal ">
+<path d="M552 384h0"></path>
+<path d="M665.5 384h0"></path>
+<rect x="552" y="373" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="608.75" y="388">"USING KEY"</text>
+</g>
+<path d="M665.5 384h10"></path>
+<g>
+<path d="M675.5 384h0"></path>
+<path d="M820.5 384h0"></path>
+<path d="M675.5 384h20"></path>
+<g class="non-terminal ">
+<path d="M695.5 384h0"></path>
+<path d="M800.5 384h0"></path>
+<rect x="695.5" y="373" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="748" y="388">SimpleName</text>
+</a>
+</g>
+<path d="M800.5 384h20"></path>
+<path d="M675.5 384a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M695.5 414h12.75"></path>
+<path d="M787.75 414h12.75"></path>
+<rect x="708.25" y="403" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="748" y="418">Dynamic</text>
+</a>
+</g>
+<path d="M800.5 414a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M820.5 384h20"></path>
+</g>
+<g>
+<path d="M840.5 384h0"></path>
+<path d="M1585.5 384h0"></path>
+<path d="M840.5 384a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M860.5 364h705"></path>
+</g>
+<path d="M1565.5 364a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M840.5 384h20"></path>
+<g>
+<path d="M860.5 384h0"></path>
+<path d="M1565.5 384h0"></path>
+<g class="terminal ">
+<path d="M860.5 384h0"></path>
+<path d="M974 384h0"></path>
+<rect x="860.5" y="373" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="917.25" y="388">"COMPARING"</text>
+</g>
+<path d="M974 384h10"></path>
+<g>
+<path d="M984 384h0"></path>
+<path d="M1565.5 384h0"></path>
+<path d="M984 384h20"></path>
+<g class="terminal ">
+<path d="M1004 384h209.75"></path>
+<path d="M1335.75 384h209.75"></path>
+<rect x="1213.75" y="373" width="122" height="22" rx="10" ry="10"></rect>
+<text x="1274.75" y="388">"ALL FIELDS"</text>
+</g>
+<path d="M1545.5 384h20"></path>
+<path d="M984 384a10 10 0 0 1 10 10v19a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1004 423h0"></path>
+<path d="M1545.5 423h0"></path>
+<path d="M1004 423h10"></path>
+<g>
+<path d="M1014 423h0"></path>
+<path d="M1535.5 423h0"></path>
+<path d="M1014 423h20"></path>
+<g>
+<path d="M1034 423h0"></path>
+<path d="M1515.5 423h0"></path>
+<g class="non-terminal ">
+<path d="M1034 423h0"></path>
+<path d="M1198.5 423h0"></path>
+<rect x="1034" y="412" width="164.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleFieldChain2"><text x="1116.25" y="427">SimpleFieldChain2</text>
+</a>
+</g>
+<path d="M1198.5 423h10"></path>
+<g>
+<path d="M1208.5 423h0"></path>
+<path d="M1362 423h0"></path>
+<path d="M1208.5 423a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1228.5 403h113.5"></path>
+</g>
+<path d="M1342 403a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1208.5 423h20"></path>
+<g class="non-terminal ">
+<path d="M1228.5 423h0"></path>
+<path d="M1342 423h0"></path>
+<rect x="1228.5" y="412" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldOffset"><text x="1285.25" y="427">FieldOffset</text>
+</a>
+</g>
+<path d="M1342 423h20"></path>
+</g>
+<g>
+<path d="M1362 423h0"></path>
+<path d="M1515.5 423h0"></path>
+<path d="M1362 423a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1382 403h113.5"></path>
+</g>
+<path d="M1495.5 403a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1362 423h20"></path>
+<g class="non-terminal ">
+<path d="M1382 423h0"></path>
+<path d="M1495.5 423h0"></path>
+<rect x="1382" y="412" width="113.5" height="22"></rect>
+<a xlink:href="#/abap/expression/FieldLength"><text x="1438.75" y="427">FieldLength</text>
+</a>
+</g>
+<path d="M1495.5 423h20"></path>
+</g>
+</g>
+<path d="M1515.5 423h20"></path>
+<path d="M1014 423a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1034 453h201"></path>
+<path d="M1314.5 453h201"></path>
+<rect x="1235" y="442" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1274.75" y="457">Dynamic</text>
+</a>
+</g>
+<path d="M1515.5 453a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M1535.5 423h10"></path>
+<path d="M1014 423a10 10 0 0 0 -10 10v29a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1014 472h521.5"></path>
+</g>
+<path d="M1535.5 472a10 10 0 0 0 10 -10v-29a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M1545.5 423a10 10 0 0 0 10 -10v-19a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1565.5 384h20"></path>
+</g>
+<g>
+<path d="M1585.5 384h0"></path>
+<path d="M1894 384h0"></path>
+<path d="M1585.5 384a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1605.5 364h268.5"></path>
+</g>
+<path d="M1874 364a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1585.5 384h20"></path>
+<g>
+<path d="M1605.5 384h0"></path>
+<path d="M1874 384h0"></path>
+<g class="terminal ">
+<path d="M1605.5 384h0"></path>
+<path d="M1719 384h0"></path>
+<rect x="1605.5" y="373" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="1662.25" y="388">"USING KEY"</text>
+</g>
+<path d="M1719 384h10"></path>
+<g>
+<path d="M1729 384h0"></path>
+<path d="M1874 384h0"></path>
+<path d="M1729 384h20"></path>
+<g class="non-terminal ">
+<path d="M1749 384h0"></path>
+<path d="M1854 384h0"></path>
+<rect x="1749" y="373" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="1801.5" y="388">SimpleName</text>
+</a>
+</g>
+<path d="M1854 384h20"></path>
+<path d="M1729 384a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M1749 414h12.75"></path>
+<path d="M1841.25 414h12.75"></path>
+<rect x="1761.75" y="403" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1801.5" y="418">Dynamic</text>
+</a>
+</g>
+<path d="M1854 414a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1874 384h20"></path>
+</g>
+</g>
+</g>
+<path d="M1920.5 384a10 10 0 0 0 10 -10v-333a10 10 0 0 1 10 -10"></path>
+<path d="M148 31a10 10 0 0 1 10 10v449a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M168 500h275.25"></path>
+<path d="M1645.25 500h275.25"></path>
+<g class="non-terminal ">
+<path d="M443.25 500h0"></path>
+<path d="M514.25 500h0"></path>
+<rect x="443.25" y="489" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Target"><text x="478.75" y="504">Target</text>
+</a>
+</g>
+<path d="M514.25 500h10"></path>
+<g>
+<path d="M524.25 500h0"></path>
+<path d="M1233.25 500h0"></path>
+<path d="M524.25 500h20"></path>
+<g>
+<path d="M544.25 500h165.25"></path>
+<path d="M1048 500h165.25"></path>
+<path d="M739.5 500h10"></path>
+<g>
+<path d="M749.5 500h49"></path>
+<path d="M969 500h49"></path>
+<g class="terminal ">
+<path d="M798.5 500h0"></path>
+<path d="M878 500h0"></path>
+<rect x="798.5" y="489" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="838.25" y="504">"INDEX"</text>
+</g>
+<path d="M878 500h10"></path>
+<path d="M888 500h10"></path>
+<g class="non-terminal ">
+<path d="M898 500h0"></path>
+<path d="M969 500h0"></path>
+<rect x="898" y="489" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="933.5" y="504">Source</text>
+</a>
+</g>
+</g>
+<path d="M1018 500h10"></path>
+<path d="M739.5 500v20a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M749.5 530h0"></path>
+<path d="M1018 530h0"></path>
+<g class="terminal ">
+<path d="M749.5 530h0"></path>
+<path d="M863 530h0"></path>
+<rect x="749.5" y="519" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="806.25" y="534">"USING KEY"</text>
+</g>
+<path d="M863 530h10"></path>
+<g>
+<path d="M873 530h0"></path>
+<path d="M1018 530h0"></path>
+<path d="M873 530h20"></path>
+<g class="non-terminal ">
+<path d="M893 530h0"></path>
+<path d="M998 530h0"></path>
+<rect x="893" y="519" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="945.5" y="534">SimpleName</text>
+</a>
+</g>
+<path d="M998 530h20"></path>
+<path d="M873 530a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M893 560h12.75"></path>
+<path d="M985.25 560h12.75"></path>
+<rect x="905.75" y="549" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="945.5" y="564">Dynamic</text>
+</a>
+</g>
+<path d="M998 560a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1018 530a10 10 0 0 0 10 -10v-20"></path>
+<g class="diagram-text">
+<title>take one or more branches, once each, in any order</title>
+<path d="M 739.5 490 h -26 a 4 4 0 0 0 -4 4 v 12 a 4 4 0 0 0 4 4 h 26 z" class="diagram-text"></path>
+<text x="724.5" y="504" class="diagram-text">1+</text>
+<path d="M 1028 490 h 16 a 4 4 0 0 1 4 4 v 12 a 4 4 0 0 1 -4 4 h -16 z" class="diagram-text"></path>
+<path d="M 1035 498 a 4 4 0 1 0 6 -1 m 2.75 -1 h -4 v 4 m 0 -3 h 2" style="stroke-width: 1.75"></path>
+</g>
+</g>
+<path d="M1213.25 500h20"></path>
+<path d="M524.25 500a10 10 0 0 1 10 10v79a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M544.25 599h127.5"></path>
+<path d="M1085.75 599h127.5"></path>
+<path d="M671.75 599a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M691.75 579h374"></path>
+</g>
+<path d="M1065.75 579a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M671.75 599h20"></path>
+<g>
+<path d="M691.75 599h0"></path>
+<path d="M1065.75 599h0"></path>
+<path d="M721.75 599h10"></path>
+<g>
+<path d="M731.75 599h17.75"></path>
+<path d="M1018 599h17.75"></path>
+<g class="terminal ">
+<path d="M749.5 599h0"></path>
+<path d="M863 599h0"></path>
+<rect x="749.5" y="588" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="806.25" y="603">"USING KEY"</text>
+</g>
+<path d="M863 599h10"></path>
+<g>
+<path d="M873 599h0"></path>
+<path d="M1018 599h0"></path>
+<path d="M873 599h20"></path>
+<g class="non-terminal ">
+<path d="M893 599h0"></path>
+<path d="M998 599h0"></path>
+<rect x="893" y="588" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="945.5" y="603">SimpleName</text>
+</a>
+</g>
+<path d="M998 599h20"></path>
+<path d="M873 599a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M893 629h12.75"></path>
+<path d="M985.25 629h12.75"></path>
+<rect x="905.75" y="618" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="945.5" y="633">Dynamic</text>
+</a>
+</g>
+<path d="M998 629a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1035.75 599h10"></path>
+<path d="M721.75 599v50a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M731.75 659h71"></path>
+<path d="M964.75 659h71"></path>
+<g class="terminal ">
+<path d="M802.75 659h0"></path>
+<path d="M873.75 659h0"></path>
+<rect x="802.75" y="648" width="71" height="22" rx="10" ry="10"></rect>
+<text x="838.25" y="663">"FROM"</text>
+</g>
+<path d="M873.75 659h10"></path>
+<path d="M883.75 659h10"></path>
+<g class="non-terminal ">
+<path d="M893.75 659h0"></path>
+<path d="M964.75 659h0"></path>
+<rect x="893.75" y="648" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="929.25" y="663">Source</text>
+</a>
+</g>
+</g>
+<path d="M1035.75 659a10 10 0 0 0 10 -10v-50"></path>
+<path d="M721.75 599v80a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M731.75 689h79.5"></path>
+<path d="M956.25 689h79.5"></path>
+<g class="terminal ">
+<path d="M811.25 689h0"></path>
+<path d="M865.25 689h0"></path>
+<rect x="811.25" y="678" width="54" height="22" rx="10" ry="10"></rect>
+<text x="838.25" y="693">"TO"</text>
+</g>
+<path d="M865.25 689h10"></path>
+<path d="M875.25 689h10"></path>
+<g class="non-terminal ">
+<path d="M885.25 689h0"></path>
+<path d="M956.25 689h0"></path>
+<rect x="885.25" y="678" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="920.75" y="693">Source</text>
+</a>
+</g>
+</g>
+<path d="M1035.75 689a10 10 0 0 0 10 -10v-80"></path>
+<path d="M721.75 599v110a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M731.75 719h0"></path>
+<path d="M1035.75 719h0"></path>
+<g class="comment ">
+<path d="M731.75 719h0"></path>
+<path d="M853.75 719h0"></path>
+<text x="792.75" y="724" class="comment">7.89 or OpenABAP</text>
+</g>
+<path d="M853.75 719h10"></path>
+<path d="M863.75 719h10"></path>
+<g>
+<path d="M873.75 719h0"></path>
+<path d="M1035.75 719h0"></path>
+<g class="terminal ">
+<path d="M873.75 719h0"></path>
+<path d="M944.75 719h0"></path>
+<rect x="873.75" y="708" width="71" height="22" rx="10" ry="10"></rect>
+<text x="909.25" y="723">"STEP"</text>
+</g>
+<path d="M944.75 719h10"></path>
+<path d="M954.75 719h10"></path>
+<g class="non-terminal ">
+<path d="M964.75 719h0"></path>
+<path d="M1035.75 719h0"></path>
+<rect x="964.75" y="708" width="71" height="22"></rect>
+<a xlink:href="#/abap/expression/Source"><text x="1000.25" y="723">Source</text>
+</a>
+</g>
+</g>
+</g>
+<path d="M1035.75 719a10 10 0 0 0 10 -10v-110"></path>
+<g class="diagram-text">
+<title>take one or more branches, once each, in any order</title>
+<path d="M 721.75 589 h -26 a 4 4 0 0 0 -4 4 v 12 a 4 4 0 0 0 4 4 h 26 z" class="diagram-text"></path>
+<text x="706.75" y="603" class="diagram-text">1+</text>
+<path d="M 1045.75 589 h 16 a 4 4 0 0 1 4 4 v 12 a 4 4 0 0 1 -4 4 h -16 z" class="diagram-text"></path>
+<path d="M 1052.75 597 a 4 4 0 1 0 6 -1 m 2.75 -1 h -4 v 4 m 0 -3 h 2" style="stroke-width: 1.75"></path>
+</g>
+</g>
+<path d="M1065.75 599h20"></path>
+</g>
+<path d="M1213.25 599a10 10 0 0 0 10 -10v-79a10 10 0 0 1 10 -10"></path>
+<path d="M524.25 500a10 10 0 0 1 10 10v238a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M544.25 758h0"></path>
+<path d="M1213.25 758h0"></path>
+<g class="terminal ">
+<path d="M544.25 758h0"></path>
+<path d="M700.25 758h0"></path>
+<rect x="544.25" y="747" width="156" height="22" rx="10" ry="10"></rect>
+<text x="622.25" y="762">"WITH TABLE KEY"</text>
+</g>
+<path d="M700.25 758h10"></path>
+<g>
+<path d="M710.25 758h0"></path>
+<path d="M1027.25 758h0"></path>
+<path d="M710.25 758a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M730.25 738h277"></path>
+</g>
+<path d="M1007.25 738a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M710.25 758h20"></path>
+<g>
+<path d="M730.25 758h0"></path>
+<path d="M1007.25 758h0"></path>
+<g>
+<path d="M730.25 758h0"></path>
+<path d="M875.25 758h0"></path>
+<path d="M730.25 758h20"></path>
+<g class="non-terminal ">
+<path d="M750.25 758h0"></path>
+<path d="M855.25 758h0"></path>
+<rect x="750.25" y="747" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SimpleName"><text x="802.75" y="762">SimpleName</text>
+</a>
+</g>
+<path d="M855.25 758h20"></path>
+<path d="M730.25 758a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M750.25 788h12.75"></path>
+<path d="M842.5 788h12.75"></path>
+<rect x="763" y="777" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="802.75" y="792">Dynamic</text>
+</a>
+</g>
+<path d="M855.25 788a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M875.25 758h10"></path>
+<g class="terminal ">
+<path d="M885.25 758h0"></path>
+<path d="M1007.25 758h0"></path>
+<rect x="885.25" y="747" width="122" height="22" rx="10" ry="10"></rect>
+<text x="946.25" y="762">"COMPONENTS"</text>
+</g>
+</g>
+<path d="M1007.25 758h20"></path>
+</g>
+<path d="M1027.25 758h10"></path>
+<g>
+<path d="M1037.25 758h0"></path>
+<path d="M1213.25 758h0"></path>
+<path d="M1037.25 758h10"></path>
+<g class="non-terminal ">
+<path d="M1047.25 758h0"></path>
+<path d="M1203.25 758h0"></path>
+<rect x="1047.25" y="747" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/ComponentCompare"><text x="1125.25" y="762">ComponentCompare</text>
+</a>
+</g>
+<path d="M1203.25 758h10"></path>
+<path d="M1047.25 758a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1047.25 778h156"></path>
+</g>
+<path d="M1203.25 778a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+</g>
+<path d="M1213.25 758a10 10 0 0 0 10 -10v-238a10 10 0 0 1 10 -10"></path>
+</g>
+<g>
+<path d="M1233.25 500h0"></path>
+<path d="M1645.25 500h0"></path>
+<path d="M1233.25 500a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1253.25 480h372"></path>
+</g>
+<path d="M1625.25 480a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1233.25 500h20"></path>
+<g>
+<path d="M1253.25 500h0"></path>
+<path d="M1625.25 500h0"></path>
+<g class="terminal ">
+<path d="M1253.25 500h0"></path>
+<path d="M1332.75 500h0"></path>
+<rect x="1253.25" y="489" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="1293" y="504">"WHERE"</text>
+</g>
+<path d="M1332.75 500h10"></path>
+<g>
+<path d="M1342.75 500h0"></path>
+<path d="M1625.25 500h0"></path>
+<path d="M1342.75 500h20"></path>
+<g class="non-terminal ">
+<path d="M1362.75 500h56"></path>
+<path d="M1549.25 500h56"></path>
+<rect x="1418.75" y="489" width="130.5" height="22"></rect>
+<a xlink:href="#/abap/expression/ComponentCond"><text x="1484" y="504">ComponentCond</text>
+</a>
+</g>
+<path d="M1605.25 500h20"></path>
+<path d="M1342.75 500a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1362.75 530h0"></path>
+<path d="M1605.25 530h0"></path>
+<g class="comment ">
+<path d="M1362.75 530h0"></path>
+<path d="M1505.75 530h0"></path>
+<text x="1434.25" y="535" class="comment">not langver=KeyUser</text>
+</g>
+<path d="M1505.75 530h10"></path>
+<path d="M1515.75 530h10"></path>
+<g class="non-terminal ">
+<path d="M1525.75 530h0"></path>
+<path d="M1605.25 530h0"></path>
+<rect x="1525.75" y="519" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/Dynamic"><text x="1565.5" y="534">Dynamic</text>
+</a>
+</g>
+</g>
+<path d="M1605.25 530a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1625.25 500h20"></path>
+</g>
+</g>
+<path d="M1920.5 500a10 10 0 0 0 10 -10v-449a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M1940.5 31h10"></path>
+<path d="M 1950.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</svg>

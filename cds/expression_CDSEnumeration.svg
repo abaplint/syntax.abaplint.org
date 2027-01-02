@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="898" height="139" viewBox="0 0 898 139">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 30v20m0 -10h20"></path>
+</g>
+<path d="M40 40h10"></path>
+<g>
+<path d="M50 40h0"></path>
+<path d="M848 40h0"></path>
+<g class="terminal ">
+<path d="M50 40h0"></path>
+<path d="M121 40h0"></path>
+<rect x="50" y="29" width="71" height="22" rx="10" ry="10"></rect>
+<text x="85.5" y="44">"ENUM"</text>
+</g>
+<path d="M121 40h10"></path>
+<path d="M131 40h10"></path>
+<g class="terminal ">
+<path d="M141 40h0"></path>
+<path d="M186.5 40h0"></path>
+<rect x="141" y="29" width="45.5" height="22" rx="10" ry="10"></rect>
+<text x="163.75" y="44">"{"</text>
+</g>
+<path d="M186.5 40h10"></path>
+<path d="M196.5 40h10"></path>
+<g>
+<path d="M206.5 40h0"></path>
+<path d="M782.5 40h0"></path>
+<path d="M206.5 40h10"></path>
+<g>
+<path d="M216.5 40h0"></path>
+<path d="M772.5 40h0"></path>
+<g>
+<path d="M216.5 40h0"></path>
+<path d="M407 40h0"></path>
+<path d="M216.5 40a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M236.5 20h150.5"></path>
+</g>
+<path d="M387 20a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M216.5 40h20"></path>
+<g>
+<path d="M236.5 40h0"></path>
+<path d="M387 40h0"></path>
+<path d="M236.5 40h10"></path>
+<g class="non-terminal ">
+<path d="M246.5 40h0"></path>
+<path d="M377 40h0"></path>
+<rect x="246.5" y="29" width="130.5" height="22"></rect>
+<a xlink:href="#/cds/expression/CDSAnnotation"><text x="311.75" y="44">CDSAnnotation</text>
+</a>
+</g>
+<path d="M377 40h10"></path>
+<path d="M246.5 40a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M246.5 60h130.5"></path>
+</g>
+<path d="M377 60a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M387 40h20"></path>
+</g>
+<path d="M407 40h10"></path>
+<g class="non-terminal ">
+<path d="M417 40h0"></path>
+<path d="M496.5 40h0"></path>
+<rect x="417" y="29" width="79.5" height="22"></rect>
+<a xlink:href="#/cds/expression/CDSName"><text x="456.75" y="44">CDSName</text>
+</a>
+</g>
+<path d="M496.5 40h10"></path>
+<path d="M506.5 40h10"></path>
+<g class="terminal ">
+<path d="M516.5 40h0"></path>
+<path d="M562 40h0"></path>
+<rect x="516.5" y="29" width="45.5" height="22" rx="10" ry="10"></rect>
+<text x="539.25" y="44">"="</text>
+</g>
+<path d="M562 40h10"></path>
+<g>
+<path d="M572 40h0"></path>
+<path d="M717 40h0"></path>
+<path d="M572 40h20"></path>
+<g class="terminal ">
+<path d="M592 40h4.25"></path>
+<path d="M692.75 40h4.25"></path>
+<rect x="596.25" y="29" width="96.5" height="22" rx="10" ry="10"></rect>
+<text x="644.5" y="44">"INITIAL"</text>
+</g>
+<path d="M697 40h20"></path>
+<path d="M572 40a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M592 70h0"></path>
+<path d="M697 70h0"></path>
+<rect x="592" y="59" width="105" height="22"></rect>
+<a xlink:href="#/cds/expression/CDSInteger"><text x="644.5" y="74">CDSInteger</text>
+</a>
+</g>
+<path d="M697 70a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+<path d="M572 40a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10"></path>
+<g class="non-terminal ">
+<path d="M592 100h4.25"></path>
+<path d="M692.75 100h4.25"></path>
+<rect x="596.25" y="89" width="96.5" height="22"></rect>
+<a xlink:href="#/cds/expression/CDSString"><text x="644.5" y="104">CDSString</text>
+</a>
+</g>
+<path d="M697 100a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M717 40h10"></path>
+<g class="terminal ">
+<path d="M727 40h0"></path>
+<path d="M772.5 40h0"></path>
+<rect x="727" y="29" width="45.5" height="22" rx="10" ry="10"></rect>
+<text x="749.75" y="44">";"</text>
+</g>
+</g>
+<path d="M772.5 40h10"></path>
+<path d="M216.5 40a10 10 0 0 0 -10 10v59a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M216.5 119h556"></path>
+</g>
+<path d="M772.5 119a10 10 0 0 0 10 -10v-59a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M782.5 40h10"></path>
+<path d="M792.5 40h10"></path>
+<g class="terminal ">
+<path d="M802.5 40h0"></path>
+<path d="M848 40h0"></path>
+<rect x="802.5" y="29" width="45.5" height="22" rx="10" ry="10"></rect>
+<text x="825.25" y="44">"}"</text>
+</g>
+</g>
+<path d="M848 40h10"></path>
+<path d="M 858 40 h 20 m 0 -10 v 20"></path>
+</g>
+</svg>

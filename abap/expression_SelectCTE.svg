@@ -1,0 +1,1268 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="railroad-diagram" width="5597" height="195" viewBox="0 0 5597 195">
+<defs>
+<style type="text/css"><![CDATA[
+path {
+stroke-width: 3;
+stroke: black;
+fill: rgba(0,0,0,0);
+}
+text {
+font: bold 14px monospace;
+text-anchor: middle;
+}
+text.diagram-text {
+font-size: 12px;
+}
+a {
+fill: blue;
+}
+text.diagram-arrow {
+font-size: 16px;
+}
+text.label {
+text-anchor: start;
+}
+text.comment {
+font: italic 12px monospace;
+}
+rect {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+}
+path.diagram-text {
+stroke-width: 3;
+stroke: black;
+fill: #BCBCBC;
+cursor: help;
+}
+]]></style>
+</defs>
+<g transform="translate(.5 .5)">
+<g>
+<path d="M20 38v20m0 -10h20"></path>
+</g>
+<path d="M40 48h10"></path>
+<g>
+<path d="M50 48h0"></path>
+<path d="M5547 48h0"></path>
+<g>
+<path d="M50 48h0"></path>
+<path d="M3315 48h0"></path>
+<g class="terminal ">
+<path d="M50 48h0"></path>
+<path d="M138 48h0"></path>
+<rect x="50" y="37" width="88" height="22" rx="10" ry="10"></rect>
+<text x="94" y="52">"SELECT"</text>
+</g>
+<path d="M138 48h10"></path>
+<g>
+<path d="M148 48h0"></path>
+<path d="M3315 48h0"></path>
+<path d="M148 48h20"></path>
+<g>
+<path d="M168 48h44.75"></path>
+<path d="M3250.25 48h44.75"></path>
+<g class="non-terminal ">
+<path d="M212.75 48h0"></path>
+<path d="M292.25 48h0"></path>
+<rect x="212.75" y="37" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFrom"><text x="252.5" y="52">SQLFrom</text>
+</a>
+</g>
+<path d="M292.25 48h10"></path>
+<g>
+<path d="M302.25 48h0"></path>
+<path d="M438.75 48h0"></path>
+<path d="M302.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M322.25 28h96.5"></path>
+</g>
+<path d="M418.75 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M302.25 48h20"></path>
+<g class="non-terminal ">
+<path d="M322.25 48h0"></path>
+<path d="M418.75 48h0"></path>
+<rect x="322.25" y="37" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLClient"><text x="370.5" y="52">SQLClient</text>
+</a>
+</g>
+<path d="M418.75 48h20"></path>
+</g>
+<g>
+<path d="M438.75 48h0"></path>
+<path d="M651.75 48h0"></path>
+<path d="M438.75 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M458.75 28h173"></path>
+</g>
+<path d="M631.75 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M438.75 48h20"></path>
+<g class="terminal ">
+<path d="M458.75 48h0"></path>
+<path d="M631.75 48h0"></path>
+<rect x="458.75" y="37" width="173" height="22" rx="10" ry="10"></rect>
+<text x="545.25" y="52">"BYPASSING BUFFER"</text>
+</g>
+<path d="M631.75 48h20"></path>
+</g>
+<path d="M651.75 48h10"></path>
+<g>
+<path d="M661.75 48h0"></path>
+<path d="M934.25 48h0"></path>
+<g class="comment ">
+<path d="M661.75 48h0"></path>
+<path d="M783.75 48h0"></path>
+<text x="722.75" y="53" class="comment">7.62 or OpenABAP</text>
+</g>
+<path d="M783.75 48h10"></path>
+<path d="M793.75 48h10"></path>
+<g class="non-terminal ">
+<path d="M803.75 48h0"></path>
+<path d="M934.25 48h0"></path>
+<rect x="803.75" y="37" width="130.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFieldsLoop"><text x="869" y="52">SQLFieldsLoop</text>
+</a>
+</g>
+</g>
+<path d="M934.25 48h10"></path>
+<g>
+<path d="M944.25 48h0"></path>
+<path d="M1140.25 48h0"></path>
+<path d="M944.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M964.25 28h156"></path>
+</g>
+<path d="M1120.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M944.25 48h20"></path>
+<g class="non-terminal ">
+<path d="M964.25 48h0"></path>
+<path d="M1120.25 48h0"></path>
+<rect x="964.25" y="37" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLForAllEntries"><text x="1042.25" y="52">SQLForAllEntries</text>
+</a>
+</g>
+<path d="M1120.25 48h20"></path>
+</g>
+<g>
+<path d="M1140.25 48h0"></path>
+<path d="M1359.25 48h0"></path>
+<path d="M1140.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1160.25 28h179"></path>
+</g>
+<path d="M1339.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1140.25 48h20"></path>
+<g>
+<path d="M1160.25 48h0"></path>
+<path d="M1339.25 48h0"></path>
+<g class="terminal ">
+<path d="M1160.25 48h0"></path>
+<path d="M1239.75 48h0"></path>
+<rect x="1160.25" y="37" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="1200" y="52">"WHERE"</text>
+</g>
+<path d="M1239.75 48h10"></path>
+<path d="M1249.75 48h10"></path>
+<g class="non-terminal ">
+<path d="M1259.75 48h0"></path>
+<path d="M1339.25 48h0"></path>
+<rect x="1259.75" y="37" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLCond"><text x="1299.5" y="52">SQLCond</text>
+</a>
+</g>
+</g>
+<path d="M1339.25 48h20"></path>
+</g>
+<path d="M1359.25 48h10"></path>
+<g>
+<path d="M1369.25 48h0"></path>
+<path d="M3250.25 48h0"></path>
+<g>
+<path d="M1369.25 48h0"></path>
+<path d="M1650.75 48h0"></path>
+<g>
+<path d="M1369.25 48h0"></path>
+<path d="M1514.25 48h0"></path>
+<path d="M1369.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1389.25 28h105"></path>
+</g>
+<path d="M1494.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1369.25 48h20"></path>
+<g class="non-terminal ">
+<path d="M1389.25 48h0"></path>
+<path d="M1494.25 48h0"></path>
+<rect x="1389.25" y="37" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLGroupBy"><text x="1441.75" y="52">SQLGroupBy</text>
+</a>
+</g>
+<path d="M1494.25 48h20"></path>
+</g>
+<g>
+<path d="M1514.25 48h0"></path>
+<path d="M1650.75 48h0"></path>
+<path d="M1514.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1534.25 28h96.5"></path>
+</g>
+<path d="M1630.75 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1514.25 48h20"></path>
+<g class="non-terminal ">
+<path d="M1534.25 48h0"></path>
+<path d="M1630.75 48h0"></path>
+<rect x="1534.25" y="37" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHaving"><text x="1582.5" y="52">SQLHaving</text>
+</a>
+</g>
+<path d="M1630.75 48h20"></path>
+</g>
+</g>
+<path d="M1650.75 48h10"></path>
+<g>
+<path d="M1660.75 48h0"></path>
+<path d="M2321.75 48h0"></path>
+<path d="M1660.75 48a10 10 0 0 0 10 -10v-8a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1680.75 20h621"></path>
+</g>
+<path d="M2301.75 20a10 10 0 0 1 10 10v8a10 10 0 0 0 10 10"></path>
+<path d="M1660.75 48h20"></path>
+<g>
+<path d="M1680.75 48h0"></path>
+<path d="M2301.75 48h0"></path>
+<g class="non-terminal ">
+<path d="M1680.75 48h0"></path>
+<path d="M1785.75 48h0"></path>
+<rect x="1680.75" y="37" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLOrderBy"><text x="1733.25" y="52">SQLOrderBy</text>
+</a>
+</g>
+<path d="M1785.75 48h10"></path>
+<g>
+<path d="M1795.75 48h0"></path>
+<path d="M1915.25 48h0"></path>
+<path d="M1795.75 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1815.75 28h79.5"></path>
+</g>
+<path d="M1895.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1795.75 48h20"></path>
+<g class="non-terminal ">
+<path d="M1815.75 48h0"></path>
+<path d="M1895.25 48h0"></path>
+<rect x="1815.75" y="37" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLUpTo"><text x="1855.5" y="52">SQLUpTo</text>
+</a>
+</g>
+<path d="M1895.25 48h20"></path>
+</g>
+<g>
+<path d="M1915.25 48h0"></path>
+<path d="M2301.75 48h0"></path>
+<path d="M1915.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1935.25 28h346.5"></path>
+</g>
+<path d="M2281.75 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1915.25 48h20"></path>
+<g>
+<path d="M1935.25 48h0"></path>
+<path d="M2281.75 48h0"></path>
+<g class="comment ">
+<path d="M1935.25 48h0"></path>
+<path d="M2057.25 48h0"></path>
+<text x="1996.25" y="53" class="comment">7.65 or OpenABAP</text>
+</g>
+<path d="M2057.25 48h10"></path>
+<path d="M2067.25 48h10"></path>
+<g>
+<path d="M2077.25 48h0"></path>
+<path d="M2281.75 48h0"></path>
+<g class="terminal ">
+<path d="M2077.25 48h0"></path>
+<path d="M2165.25 48h0"></path>
+<rect x="2077.25" y="37" width="88" height="22" rx="10" ry="10"></rect>
+<text x="2121.25" y="52">"OFFSET"</text>
+</g>
+<path d="M2165.25 48h10"></path>
+<path d="M2175.25 48h10"></path>
+<g class="non-terminal ">
+<path d="M2185.25 48h0"></path>
+<path d="M2281.75 48h0"></path>
+<rect x="2185.25" y="37" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLSource"><text x="2233.5" y="52">SQLSource</text>
+</a>
+</g>
+</g>
+</g>
+<path d="M2281.75 48h20"></path>
+</g>
+</g>
+<path d="M2301.75 48h20"></path>
+</g>
+<g>
+<path d="M2321.75 48h0"></path>
+<path d="M2449.75 48h0"></path>
+<path d="M2321.75 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2341.75 28h88"></path>
+</g>
+<path d="M2429.75 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2321.75 48h20"></path>
+<g class="non-terminal ">
+<path d="M2341.75 48h0"></path>
+<path d="M2429.75 48h0"></path>
+<rect x="2341.75" y="37" width="88" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHints"><text x="2385.75" y="52">SQLHints</text>
+</a>
+</g>
+<path d="M2429.75 48h20"></path>
+</g>
+<g>
+<path d="M2449.75 48h0"></path>
+<path d="M2729.25 48h0"></path>
+<path d="M2449.75 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2469.75 28h239.5"></path>
+</g>
+<path d="M2709.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2449.75 48h20"></path>
+<g>
+<path d="M2469.75 48h0"></path>
+<path d="M2709.25 48h0"></path>
+<g class="comment ">
+<path d="M2469.75 48h0"></path>
+<path d="M2507.75 48h0"></path>
+<text x="2488.75" y="53" class="comment">7.93</text>
+</g>
+<path d="M2507.75 48h10"></path>
+<path d="M2517.75 48h10"></path>
+<g class="non-terminal ">
+<path d="M2527.75 48h0"></path>
+<path d="M2709.25 48h0"></path>
+<rect x="2527.75" y="37" width="181.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLPrivilegedAccess"><text x="2618.5" y="52">SQLPrivilegedAccess</text>
+</a>
+</g>
+</g>
+<path d="M2709.25 48h20"></path>
+</g>
+<g>
+<path d="M2729.25 48h0"></path>
+<path d="M2874.25 48h0"></path>
+<path d="M2729.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2749.25 28h105"></path>
+</g>
+<path d="M2854.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2729.25 48h20"></path>
+<g class="non-terminal ">
+<path d="M2749.25 48h0"></path>
+<path d="M2854.25 48h0"></path>
+<rect x="2749.25" y="37" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLOptions"><text x="2801.75" y="52">SQLOptions</text>
+</a>
+</g>
+<path d="M2854.25 48h20"></path>
+</g>
+<g>
+<path d="M2874.25 48h0"></path>
+<path d="M3250.25 48h0"></path>
+<path d="M2874.25 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2894.25 28h336"></path>
+</g>
+<path d="M3230.25 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2874.25 48h20"></path>
+<g>
+<path d="M2894.25 48h0"></path>
+<path d="M3230.25 48h0"></path>
+<g class="comment ">
+<path d="M2894.25 48h0"></path>
+<path d="M3037.25 48h0"></path>
+<text x="2965.75" y="53" class="comment">not langver=KeyUser</text>
+</g>
+<path d="M3037.25 48h10"></path>
+<path d="M3047.25 48h10"></path>
+<g class="non-terminal ">
+<path d="M3057.25 48h0"></path>
+<path d="M3230.25 48h0"></path>
+<rect x="3057.25" y="37" width="173" height="22"></rect>
+<a xlink:href="#/abap/expression/DatabaseConnection"><text x="3143.75" y="52">DatabaseConnection</text>
+</a>
+</g>
+</g>
+<path d="M3230.25 48h20"></path>
+</g>
+</g>
+</g>
+<path d="M3295 48h20"></path>
+<path d="M148 48a10 10 0 0 1 10 10v27a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M168 95h0"></path>
+<path d="M3295 95h0"></path>
+<g>
+<path d="M168 95h0"></path>
+<path d="M313 95h0"></path>
+<path d="M168 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M188 75h105"></path>
+</g>
+<path d="M293 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M168 95h20"></path>
+<g class="terminal ">
+<path d="M188 95h0"></path>
+<path d="M293 95h0"></path>
+<rect x="188" y="84" width="105" height="22" rx="10" ry="10"></rect>
+<text x="240.5" y="99">"DISTINCT"</text>
+</g>
+<path d="M293 95h20"></path>
+</g>
+<path d="M313 95h10"></path>
+<g class="non-terminal ">
+<path d="M323 95h0"></path>
+<path d="M530 95h0"></path>
+<rect x="323" y="84" width="207" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFieldListLoopGreedy"><text x="426.5" y="99">SQLFieldListLoopGreedy</text>
+</a>
+</g>
+<path d="M530 95h10"></path>
+<path d="M540 95h10"></path>
+<g class="non-terminal ">
+<path d="M550 95h0"></path>
+<path d="M629.5 95h0"></path>
+<rect x="550" y="84" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFrom"><text x="589.75" y="99">SQLFrom</text>
+</a>
+</g>
+<path d="M629.5 95h10"></path>
+<g>
+<path d="M639.5 95h0"></path>
+<path d="M776 95h0"></path>
+<path d="M639.5 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M659.5 75h96.5"></path>
+</g>
+<path d="M756 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M639.5 95h20"></path>
+<g class="non-terminal ">
+<path d="M659.5 95h0"></path>
+<path d="M756 95h0"></path>
+<rect x="659.5" y="84" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLClient"><text x="707.75" y="99">SQLClient</text>
+</a>
+</g>
+<path d="M756 95h20"></path>
+</g>
+<g>
+<path d="M776 95h0"></path>
+<path d="M989 95h0"></path>
+<path d="M776 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M796 75h173"></path>
+</g>
+<path d="M969 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M776 95h20"></path>
+<g class="terminal ">
+<path d="M796 95h0"></path>
+<path d="M969 95h0"></path>
+<rect x="796" y="84" width="173" height="22" rx="10" ry="10"></rect>
+<text x="882.5" y="99">"BYPASSING BUFFER"</text>
+</g>
+<path d="M969 95h20"></path>
+</g>
+<g>
+<path d="M989 95h0"></path>
+<path d="M1185 95h0"></path>
+<path d="M989 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1009 75h156"></path>
+</g>
+<path d="M1165 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M989 95h20"></path>
+<g class="non-terminal ">
+<path d="M1009 95h0"></path>
+<path d="M1165 95h0"></path>
+<rect x="1009" y="84" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLForAllEntries"><text x="1087" y="99">SQLForAllEntries</text>
+</a>
+</g>
+<path d="M1165 95h20"></path>
+</g>
+<g>
+<path d="M1185 95h0"></path>
+<path d="M1404 95h0"></path>
+<path d="M1185 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1205 75h179"></path>
+</g>
+<path d="M1384 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1185 95h20"></path>
+<g>
+<path d="M1205 95h0"></path>
+<path d="M1384 95h0"></path>
+<g class="terminal ">
+<path d="M1205 95h0"></path>
+<path d="M1284.5 95h0"></path>
+<rect x="1205" y="84" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="1244.75" y="99">"WHERE"</text>
+</g>
+<path d="M1284.5 95h10"></path>
+<path d="M1294.5 95h10"></path>
+<g class="non-terminal ">
+<path d="M1304.5 95h0"></path>
+<path d="M1384 95h0"></path>
+<rect x="1304.5" y="84" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLCond"><text x="1344.25" y="99">SQLCond</text>
+</a>
+</g>
+</g>
+<path d="M1384 95h20"></path>
+</g>
+<path d="M1404 95h10"></path>
+<g>
+<path d="M1414 95h0"></path>
+<path d="M3295 95h0"></path>
+<g>
+<path d="M1414 95h0"></path>
+<path d="M1695.5 95h0"></path>
+<g>
+<path d="M1414 95h0"></path>
+<path d="M1559 95h0"></path>
+<path d="M1414 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1434 75h105"></path>
+</g>
+<path d="M1539 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1414 95h20"></path>
+<g class="non-terminal ">
+<path d="M1434 95h0"></path>
+<path d="M1539 95h0"></path>
+<rect x="1434" y="84" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLGroupBy"><text x="1486.5" y="99">SQLGroupBy</text>
+</a>
+</g>
+<path d="M1539 95h20"></path>
+</g>
+<g>
+<path d="M1559 95h0"></path>
+<path d="M1695.5 95h0"></path>
+<path d="M1559 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1579 75h96.5"></path>
+</g>
+<path d="M1675.5 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1559 95h20"></path>
+<g class="non-terminal ">
+<path d="M1579 95h0"></path>
+<path d="M1675.5 95h0"></path>
+<rect x="1579" y="84" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHaving"><text x="1627.25" y="99">SQLHaving</text>
+</a>
+</g>
+<path d="M1675.5 95h20"></path>
+</g>
+</g>
+<path d="M1695.5 95h10"></path>
+<g>
+<path d="M1705.5 95h0"></path>
+<path d="M2366.5 95h0"></path>
+<path d="M1705.5 95a10 10 0 0 0 10 -10v-8a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1725.5 67h621"></path>
+</g>
+<path d="M2346.5 67a10 10 0 0 1 10 10v8a10 10 0 0 0 10 10"></path>
+<path d="M1705.5 95h20"></path>
+<g>
+<path d="M1725.5 95h0"></path>
+<path d="M2346.5 95h0"></path>
+<g class="non-terminal ">
+<path d="M1725.5 95h0"></path>
+<path d="M1830.5 95h0"></path>
+<rect x="1725.5" y="84" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLOrderBy"><text x="1778" y="99">SQLOrderBy</text>
+</a>
+</g>
+<path d="M1830.5 95h10"></path>
+<g>
+<path d="M1840.5 95h0"></path>
+<path d="M1960 95h0"></path>
+<path d="M1840.5 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1860.5 75h79.5"></path>
+</g>
+<path d="M1940 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1840.5 95h20"></path>
+<g class="non-terminal ">
+<path d="M1860.5 95h0"></path>
+<path d="M1940 95h0"></path>
+<rect x="1860.5" y="84" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLUpTo"><text x="1900.25" y="99">SQLUpTo</text>
+</a>
+</g>
+<path d="M1940 95h20"></path>
+</g>
+<g>
+<path d="M1960 95h0"></path>
+<path d="M2346.5 95h0"></path>
+<path d="M1960 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1980 75h346.5"></path>
+</g>
+<path d="M2326.5 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1960 95h20"></path>
+<g>
+<path d="M1980 95h0"></path>
+<path d="M2326.5 95h0"></path>
+<g class="comment ">
+<path d="M1980 95h0"></path>
+<path d="M2102 95h0"></path>
+<text x="2041" y="100" class="comment">7.65 or OpenABAP</text>
+</g>
+<path d="M2102 95h10"></path>
+<path d="M2112 95h10"></path>
+<g>
+<path d="M2122 95h0"></path>
+<path d="M2326.5 95h0"></path>
+<g class="terminal ">
+<path d="M2122 95h0"></path>
+<path d="M2210 95h0"></path>
+<rect x="2122" y="84" width="88" height="22" rx="10" ry="10"></rect>
+<text x="2166" y="99">"OFFSET"</text>
+</g>
+<path d="M2210 95h10"></path>
+<path d="M2220 95h10"></path>
+<g class="non-terminal ">
+<path d="M2230 95h0"></path>
+<path d="M2326.5 95h0"></path>
+<rect x="2230" y="84" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLSource"><text x="2278.25" y="99">SQLSource</text>
+</a>
+</g>
+</g>
+</g>
+<path d="M2326.5 95h20"></path>
+</g>
+</g>
+<path d="M2346.5 95h20"></path>
+</g>
+<g>
+<path d="M2366.5 95h0"></path>
+<path d="M2494.5 95h0"></path>
+<path d="M2366.5 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2386.5 75h88"></path>
+</g>
+<path d="M2474.5 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2366.5 95h20"></path>
+<g class="non-terminal ">
+<path d="M2386.5 95h0"></path>
+<path d="M2474.5 95h0"></path>
+<rect x="2386.5" y="84" width="88" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHints"><text x="2430.5" y="99">SQLHints</text>
+</a>
+</g>
+<path d="M2474.5 95h20"></path>
+</g>
+<g>
+<path d="M2494.5 95h0"></path>
+<path d="M2774 95h0"></path>
+<path d="M2494.5 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2514.5 75h239.5"></path>
+</g>
+<path d="M2754 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2494.5 95h20"></path>
+<g>
+<path d="M2514.5 95h0"></path>
+<path d="M2754 95h0"></path>
+<g class="comment ">
+<path d="M2514.5 95h0"></path>
+<path d="M2552.5 95h0"></path>
+<text x="2533.5" y="100" class="comment">7.93</text>
+</g>
+<path d="M2552.5 95h10"></path>
+<path d="M2562.5 95h10"></path>
+<g class="non-terminal ">
+<path d="M2572.5 95h0"></path>
+<path d="M2754 95h0"></path>
+<rect x="2572.5" y="84" width="181.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLPrivilegedAccess"><text x="2663.25" y="99">SQLPrivilegedAccess</text>
+</a>
+</g>
+</g>
+<path d="M2754 95h20"></path>
+</g>
+<g>
+<path d="M2774 95h0"></path>
+<path d="M2919 95h0"></path>
+<path d="M2774 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2794 75h105"></path>
+</g>
+<path d="M2899 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2774 95h20"></path>
+<g class="non-terminal ">
+<path d="M2794 95h0"></path>
+<path d="M2899 95h0"></path>
+<rect x="2794" y="84" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLOptions"><text x="2846.5" y="99">SQLOptions</text>
+</a>
+</g>
+<path d="M2899 95h20"></path>
+</g>
+<g>
+<path d="M2919 95h0"></path>
+<path d="M3295 95h0"></path>
+<path d="M2919 95a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M2939 75h336"></path>
+</g>
+<path d="M3275 75a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M2919 95h20"></path>
+<g>
+<path d="M2939 95h0"></path>
+<path d="M3275 95h0"></path>
+<g class="comment ">
+<path d="M2939 95h0"></path>
+<path d="M3082 95h0"></path>
+<text x="3010.5" y="100" class="comment">not langver=KeyUser</text>
+</g>
+<path d="M3082 95h10"></path>
+<path d="M3092 95h10"></path>
+<g class="non-terminal ">
+<path d="M3102 95h0"></path>
+<path d="M3275 95h0"></path>
+<rect x="3102" y="84" width="173" height="22"></rect>
+<a xlink:href="#/abap/expression/DatabaseConnection"><text x="3188.5" y="99">DatabaseConnection</text>
+</a>
+</g>
+</g>
+<path d="M3275 95h20"></path>
+</g>
+</g>
+</g>
+<path d="M3295 95a10 10 0 0 0 10 -10v-27a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M3315 48h10"></path>
+<g>
+<path d="M3325 48h0"></path>
+<path d="M5547 48h0"></path>
+<path d="M3325 48a10 10 0 0 0 10 -10v-8a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M3345 20h2182"></path>
+</g>
+<path d="M5527 20a10 10 0 0 1 10 10v8a10 10 0 0 0 10 10"></path>
+<path d="M3325 48h20"></path>
+<g>
+<path d="M3345 48h0"></path>
+<path d="M5527 48h0"></path>
+<path d="M3345 48h10"></path>
+<g>
+<path d="M3355 48h0"></path>
+<path d="M5517 48h0"></path>
+<g>
+<path d="M3355 48h0"></path>
+<path d="M3811.5 48h0"></path>
+<path d="M3355 48h20"></path>
+<g>
+<path d="M3375 48h0"></path>
+<path d="M3791.5 48h0"></path>
+<g class="comment ">
+<path d="M3375 48h0"></path>
+<path d="M3497 48h0"></path>
+<text x="3436" y="53" class="comment">7.62 or OpenABAP</text>
+</g>
+<path d="M3497 48h10"></path>
+<path d="M3507 48h10"></path>
+<g>
+<path d="M3517 48h0"></path>
+<path d="M3791.5 48h0"></path>
+<g class="terminal ">
+<path d="M3517 48h0"></path>
+<path d="M3596.5 48h0"></path>
+<rect x="3517" y="37" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="3556.75" y="52">"UNION"</text>
+</g>
+<path d="M3596.5 48h10"></path>
+<g>
+<path d="M3606.5 48h0"></path>
+<path d="M3791.5 48h0"></path>
+<path d="M3606.5 48a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M3626.5 28h145"></path>
+</g>
+<path d="M3771.5 28a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M3606.5 48h20"></path>
+<g>
+<path d="M3626.5 48h0"></path>
+<path d="M3771.5 48h0"></path>
+<path d="M3626.5 48h20"></path>
+<g class="terminal ">
+<path d="M3646.5 48h0"></path>
+<path d="M3751.5 48h0"></path>
+<rect x="3646.5" y="37" width="105" height="22" rx="10" ry="10"></rect>
+<text x="3699" y="52">"DISTINCT"</text>
+</g>
+<path d="M3751.5 48h20"></path>
+<path d="M3626.5 48a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g class="terminal ">
+<path d="M3646.5 78h21.25"></path>
+<path d="M3730.25 78h21.25"></path>
+<rect x="3667.75" y="67" width="62.5" height="22" rx="10" ry="10"></rect>
+<text x="3699" y="82">"ALL"</text>
+</g>
+<path d="M3751.5 78a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M3771.5 48h20"></path>
+</g>
+</g>
+</g>
+<path d="M3791.5 48h20"></path>
+<path d="M3355 48a10 10 0 0 1 10 10v49a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M3375 117h30"></path>
+<path d="M3761.5 117h30"></path>
+<g class="comment ">
+<path d="M3405 117h0"></path>
+<path d="M3443 117h0"></path>
+<text x="3424" y="122" class="comment">7.85</text>
+</g>
+<path d="M3443 117h10"></path>
+<g>
+<path d="M3453 117h0"></path>
+<path d="M3761.5 117h0"></path>
+<path d="M3453 117h20"></path>
+<g>
+<path d="M3473 117h0"></path>
+<path d="M3741.5 117h0"></path>
+<g class="terminal ">
+<path d="M3473 117h0"></path>
+<path d="M3586.5 117h0"></path>
+<rect x="3473" y="106" width="113.5" height="22" rx="10" ry="10"></rect>
+<text x="3529.75" y="121">"INTERSECT"</text>
+</g>
+<path d="M3586.5 117h10"></path>
+<g>
+<path d="M3596.5 117h0"></path>
+<path d="M3741.5 117h0"></path>
+<path d="M3596.5 117a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M3616.5 97h105"></path>
+</g>
+<path d="M3721.5 97a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M3596.5 117h20"></path>
+<g class="terminal ">
+<path d="M3616.5 117h0"></path>
+<path d="M3721.5 117h0"></path>
+<rect x="3616.5" y="106" width="105" height="22" rx="10" ry="10"></rect>
+<text x="3669" y="121">"DISTINCT"</text>
+</g>
+<path d="M3721.5 117h20"></path>
+</g>
+</g>
+<path d="M3741.5 117h20"></path>
+<path d="M3453 117a10 10 0 0 1 10 10v19a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M3473 156h12.75"></path>
+<path d="M3728.75 156h12.75"></path>
+<g class="terminal ">
+<path d="M3485.75 156h0"></path>
+<path d="M3573.75 156h0"></path>
+<rect x="3485.75" y="145" width="88" height="22" rx="10" ry="10"></rect>
+<text x="3529.75" y="160">"EXCEPT"</text>
+</g>
+<path d="M3573.75 156h10"></path>
+<g>
+<path d="M3583.75 156h0"></path>
+<path d="M3728.75 156h0"></path>
+<path d="M3583.75 156a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M3603.75 136h105"></path>
+</g>
+<path d="M3708.75 136a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M3583.75 156h20"></path>
+<g class="terminal ">
+<path d="M3603.75 156h0"></path>
+<path d="M3708.75 156h0"></path>
+<rect x="3603.75" y="145" width="105" height="22" rx="10" ry="10"></rect>
+<text x="3656.25" y="160">"DISTINCT"</text>
+</g>
+<path d="M3708.75 156h20"></path>
+</g>
+</g>
+<path d="M3741.5 156a10 10 0 0 0 10 -10v-19a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M3791.5 117a10 10 0 0 0 10 -10v-49a10 10 0 0 1 10 -10"></path>
+</g>
+<g>
+<path d="M3811.5 48h0"></path>
+<path d="M5517 48h0"></path>
+<path d="M3811.5 48h20"></path>
+<g class="non-terminal ">
+<path d="M3831.5 48h767.5"></path>
+<path d="M4729.5 48h767.5"></path>
+<rect x="4599" y="37" width="130.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLSetOpGroup"><text x="4664.25" y="52">SQLSetOpGroup</text>
+</a>
+</g>
+<path d="M5497 48h20"></path>
+<path d="M3811.5 48a10 10 0 0 1 10 10v19a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M3831.5 87h0"></path>
+<path d="M5497 87h0"></path>
+<g class="terminal ">
+<path d="M3831.5 87h0"></path>
+<path d="M3919.5 87h0"></path>
+<rect x="3831.5" y="76" width="88" height="22" rx="10" ry="10"></rect>
+<text x="3875.5" y="91">"SELECT"</text>
+</g>
+<path d="M3919.5 87h10"></path>
+<g>
+<path d="M3929.5 87h0"></path>
+<path d="M5497 87h0"></path>
+<path d="M3929.5 87h20"></path>
+<g>
+<path d="M3949.5 87h44.75"></path>
+<path d="M5432.25 87h44.75"></path>
+<g class="non-terminal ">
+<path d="M3994.25 87h0"></path>
+<path d="M4073.75 87h0"></path>
+<rect x="3994.25" y="76" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFrom"><text x="4034" y="91">SQLFrom</text>
+</a>
+</g>
+<path d="M4073.75 87h10"></path>
+<g>
+<path d="M4083.75 87h0"></path>
+<path d="M4220.25 87h0"></path>
+<path d="M4083.75 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4103.75 67h96.5"></path>
+</g>
+<path d="M4200.25 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4083.75 87h20"></path>
+<g class="non-terminal ">
+<path d="M4103.75 87h0"></path>
+<path d="M4200.25 87h0"></path>
+<rect x="4103.75" y="76" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLClient"><text x="4152" y="91">SQLClient</text>
+</a>
+</g>
+<path d="M4200.25 87h20"></path>
+</g>
+<g>
+<path d="M4220.25 87h0"></path>
+<path d="M4433.25 87h0"></path>
+<path d="M4220.25 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4240.25 67h173"></path>
+</g>
+<path d="M4413.25 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4220.25 87h20"></path>
+<g class="terminal ">
+<path d="M4240.25 87h0"></path>
+<path d="M4413.25 87h0"></path>
+<rect x="4240.25" y="76" width="173" height="22" rx="10" ry="10"></rect>
+<text x="4326.75" y="91">"BYPASSING BUFFER"</text>
+</g>
+<path d="M4413.25 87h20"></path>
+</g>
+<path d="M4433.25 87h10"></path>
+<g>
+<path d="M4443.25 87h0"></path>
+<path d="M4715.75 87h0"></path>
+<g class="comment ">
+<path d="M4443.25 87h0"></path>
+<path d="M4565.25 87h0"></path>
+<text x="4504.25" y="92" class="comment">7.62 or OpenABAP</text>
+</g>
+<path d="M4565.25 87h10"></path>
+<path d="M4575.25 87h10"></path>
+<g class="non-terminal ">
+<path d="M4585.25 87h0"></path>
+<path d="M4715.75 87h0"></path>
+<rect x="4585.25" y="76" width="130.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFieldsLoop"><text x="4650.5" y="91">SQLFieldsLoop</text>
+</a>
+</g>
+</g>
+<path d="M4715.75 87h10"></path>
+<g>
+<path d="M4725.75 87h0"></path>
+<path d="M4921.75 87h0"></path>
+<path d="M4725.75 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4745.75 67h156"></path>
+</g>
+<path d="M4901.75 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4725.75 87h20"></path>
+<g class="non-terminal ">
+<path d="M4745.75 87h0"></path>
+<path d="M4901.75 87h0"></path>
+<rect x="4745.75" y="76" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLForAllEntries"><text x="4823.75" y="91">SQLForAllEntries</text>
+</a>
+</g>
+<path d="M4901.75 87h20"></path>
+</g>
+<g>
+<path d="M4921.75 87h0"></path>
+<path d="M5140.75 87h0"></path>
+<path d="M4921.75 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4941.75 67h179"></path>
+</g>
+<path d="M5120.75 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4921.75 87h20"></path>
+<g>
+<path d="M4941.75 87h0"></path>
+<path d="M5120.75 87h0"></path>
+<g class="terminal ">
+<path d="M4941.75 87h0"></path>
+<path d="M5021.25 87h0"></path>
+<rect x="4941.75" y="76" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="4981.5" y="91">"WHERE"</text>
+</g>
+<path d="M5021.25 87h10"></path>
+<path d="M5031.25 87h10"></path>
+<g class="non-terminal ">
+<path d="M5041.25 87h0"></path>
+<path d="M5120.75 87h0"></path>
+<rect x="5041.25" y="76" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLCond"><text x="5081" y="91">SQLCond</text>
+</a>
+</g>
+</g>
+<path d="M5120.75 87h20"></path>
+</g>
+<path d="M5140.75 87h10"></path>
+<g>
+<path d="M5150.75 87h0"></path>
+<path d="M5432.25 87h0"></path>
+<g>
+<path d="M5150.75 87h0"></path>
+<path d="M5295.75 87h0"></path>
+<path d="M5150.75 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M5170.75 67h105"></path>
+</g>
+<path d="M5275.75 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M5150.75 87h20"></path>
+<g class="non-terminal ">
+<path d="M5170.75 87h0"></path>
+<path d="M5275.75 87h0"></path>
+<rect x="5170.75" y="76" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLGroupBy"><text x="5223.25" y="91">SQLGroupBy</text>
+</a>
+</g>
+<path d="M5275.75 87h20"></path>
+</g>
+<g>
+<path d="M5295.75 87h0"></path>
+<path d="M5432.25 87h0"></path>
+<path d="M5295.75 87a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M5315.75 67h96.5"></path>
+</g>
+<path d="M5412.25 67a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M5295.75 87h20"></path>
+<g class="non-terminal ">
+<path d="M5315.75 87h0"></path>
+<path d="M5412.25 87h0"></path>
+<rect x="5315.75" y="76" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHaving"><text x="5364" y="91">SQLHaving</text>
+</a>
+</g>
+<path d="M5412.25 87h20"></path>
+</g>
+</g>
+</g>
+<path d="M5477 87h20"></path>
+<path d="M3929.5 87a10 10 0 0 1 10 10v19a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M3949.5 126h0"></path>
+<path d="M5477 126h0"></path>
+<g>
+<path d="M3949.5 126h0"></path>
+<path d="M4094.5 126h0"></path>
+<path d="M3949.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M3969.5 106h105"></path>
+</g>
+<path d="M4074.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M3949.5 126h20"></path>
+<g class="terminal ">
+<path d="M3969.5 126h0"></path>
+<path d="M4074.5 126h0"></path>
+<rect x="3969.5" y="115" width="105" height="22" rx="10" ry="10"></rect>
+<text x="4022" y="130">"DISTINCT"</text>
+</g>
+<path d="M4074.5 126h20"></path>
+</g>
+<path d="M4094.5 126h10"></path>
+<g class="non-terminal ">
+<path d="M4104.5 126h0"></path>
+<path d="M4311.5 126h0"></path>
+<rect x="4104.5" y="115" width="207" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFieldListLoopGreedy"><text x="4208" y="130">SQLFieldListLoopGreedy</text>
+</a>
+</g>
+<path d="M4311.5 126h10"></path>
+<path d="M4321.5 126h10"></path>
+<g class="non-terminal ">
+<path d="M4331.5 126h0"></path>
+<path d="M4411 126h0"></path>
+<rect x="4331.5" y="115" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLFrom"><text x="4371.25" y="130">SQLFrom</text>
+</a>
+</g>
+<path d="M4411 126h10"></path>
+<g>
+<path d="M4421 126h0"></path>
+<path d="M4557.5 126h0"></path>
+<path d="M4421 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4441 106h96.5"></path>
+</g>
+<path d="M4537.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4421 126h20"></path>
+<g class="non-terminal ">
+<path d="M4441 126h0"></path>
+<path d="M4537.5 126h0"></path>
+<rect x="4441" y="115" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLClient"><text x="4489.25" y="130">SQLClient</text>
+</a>
+</g>
+<path d="M4537.5 126h20"></path>
+</g>
+<g>
+<path d="M4557.5 126h0"></path>
+<path d="M4770.5 126h0"></path>
+<path d="M4557.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4577.5 106h173"></path>
+</g>
+<path d="M4750.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4557.5 126h20"></path>
+<g class="terminal ">
+<path d="M4577.5 126h0"></path>
+<path d="M4750.5 126h0"></path>
+<rect x="4577.5" y="115" width="173" height="22" rx="10" ry="10"></rect>
+<text x="4664" y="130">"BYPASSING BUFFER"</text>
+</g>
+<path d="M4750.5 126h20"></path>
+</g>
+<g>
+<path d="M4770.5 126h0"></path>
+<path d="M4966.5 126h0"></path>
+<path d="M4770.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4790.5 106h156"></path>
+</g>
+<path d="M4946.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4770.5 126h20"></path>
+<g class="non-terminal ">
+<path d="M4790.5 126h0"></path>
+<path d="M4946.5 126h0"></path>
+<rect x="4790.5" y="115" width="156" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLForAllEntries"><text x="4868.5" y="130">SQLForAllEntries</text>
+</a>
+</g>
+<path d="M4946.5 126h20"></path>
+</g>
+<g>
+<path d="M4966.5 126h0"></path>
+<path d="M5185.5 126h0"></path>
+<path d="M4966.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M4986.5 106h179"></path>
+</g>
+<path d="M5165.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M4966.5 126h20"></path>
+<g>
+<path d="M4986.5 126h0"></path>
+<path d="M5165.5 126h0"></path>
+<g class="terminal ">
+<path d="M4986.5 126h0"></path>
+<path d="M5066 126h0"></path>
+<rect x="4986.5" y="115" width="79.5" height="22" rx="10" ry="10"></rect>
+<text x="5026.25" y="130">"WHERE"</text>
+</g>
+<path d="M5066 126h10"></path>
+<path d="M5076 126h10"></path>
+<g class="non-terminal ">
+<path d="M5086 126h0"></path>
+<path d="M5165.5 126h0"></path>
+<rect x="5086" y="115" width="79.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLCond"><text x="5125.75" y="130">SQLCond</text>
+</a>
+</g>
+</g>
+<path d="M5165.5 126h20"></path>
+</g>
+<path d="M5185.5 126h10"></path>
+<g>
+<path d="M5195.5 126h0"></path>
+<path d="M5477 126h0"></path>
+<g>
+<path d="M5195.5 126h0"></path>
+<path d="M5340.5 126h0"></path>
+<path d="M5195.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M5215.5 106h105"></path>
+</g>
+<path d="M5320.5 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M5195.5 126h20"></path>
+<g class="non-terminal ">
+<path d="M5215.5 126h0"></path>
+<path d="M5320.5 126h0"></path>
+<rect x="5215.5" y="115" width="105" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLGroupBy"><text x="5268" y="130">SQLGroupBy</text>
+</a>
+</g>
+<path d="M5320.5 126h20"></path>
+</g>
+<g>
+<path d="M5340.5 126h0"></path>
+<path d="M5477 126h0"></path>
+<path d="M5340.5 126a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M5360.5 106h96.5"></path>
+</g>
+<path d="M5457 106a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M5340.5 126h20"></path>
+<g class="non-terminal ">
+<path d="M5360.5 126h0"></path>
+<path d="M5457 126h0"></path>
+<rect x="5360.5" y="115" width="96.5" height="22"></rect>
+<a xlink:href="#/abap/expression/SQLHaving"><text x="5408.75" y="130">SQLHaving</text>
+</a>
+</g>
+<path d="M5457 126h20"></path>
+</g>
+</g>
+</g>
+<path d="M5477 126a10 10 0 0 0 10 -10v-19a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M5497 87a10 10 0 0 0 10 -10v-19a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M5517 48h10"></path>
+<path d="M3355 48a10 10 0 0 0 -10 10v107a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M3355 175h2162"></path>
+</g>
+<path d="M5517 175a10 10 0 0 0 10 -10v-107a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M5527 48h20"></path>
+</g>
+</g>
+<path d="M5547 48h10"></path>
+<path d="M 5557 48 h 20 m 0 -10 v 20"></path>
+</g>
+</svg>
